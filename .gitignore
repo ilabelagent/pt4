@@ -1,0 +1,46 @@
+# PHP Exchange (PT4) .gitignore
+
+# PHP
+/vendor/
+composer.lock
+
+# Configuration
+config.php
+database.php
+.env
+
+# User uploads
+uploads/
+user_files/
+
+# Logs
+logs/
+*.log
+error_log
+
+# Cache
+cache/
+tmp/
+temp/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+credentials/
+keys/
+*.pem
+
+# Database dumps
+*.sql
+*.db
+
+# Sessions
+sessions/
